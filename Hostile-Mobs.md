@@ -1,0 +1,13 @@
+The dangers of the night! Some also spawn in dungeons!
+
+### Bone Spider
+![](https://i.imgur.com/mqfK0Jb.png)
+Spooky, tough spider variants that shoot bone shards at you! They're heavy thankfully so they can't climb up blocks. 
+
+They rarely spawn at night and in the Overworld only
+
+### Skeleton Wolf
+The pets of the skeletons! They will attack you and also buff their skeletal allies if you don't defeat them fast enough!
+
+### Tropical Slime
+Work in progress mob
