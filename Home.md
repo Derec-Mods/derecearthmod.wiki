@@ -1,4 +1,4 @@
-Welcome to the earthmobsmodwiki wiki!
+Welcome to the wiki for Derec's Earth Mod!
 
 The Wiki is a work in progress
 
