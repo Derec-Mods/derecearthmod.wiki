@@ -1,4 +1,5 @@
 ### Furnace Golem
+![](https://i.imgur.com/zFRRH7G.png)
 A tougher, and more durable defender than it's cousin! 
 
 They will spawn rarely naturally and can also be constructed!
