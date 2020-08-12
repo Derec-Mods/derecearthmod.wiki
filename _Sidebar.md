@@ -10,6 +10,6 @@
 ### Blocks
 [Basic Blocks](https://github.com/DereC4/derecearthmod/wiki/Blocks)
 
-[Tappables]()
+[Tappables](https://github.com/DereC4/derecearthmod/wiki/Tappables)
 
 [Fluids](https://github.com/DereC4/derecearthmod/wiki/Fluids)
