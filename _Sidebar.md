@@ -18,3 +18,6 @@
 
 ### Other
 [Items](https://github.com/DereC4/derecearthmod/wiki/Items)
+
+### Guides
+[Basic Achievement Guide](https://github.com/DereC4/derecearthmod/wiki/Basic-Achievement-Guide)
