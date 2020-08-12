@@ -17,3 +17,8 @@ A glass cannon as fragile as it's pumpkin counterpart but packs more of a punch 
 ![](https://i.imgur.com/mKMV00f.png)
 
 A sheep variant that will ram you back if you try to attack it! Upon death, it drops horns which can be grounded into bone meal or blown to make a fun sound for fun.
+
+### Jolly Llama
+![](https://i.imgur.com/1t1N6QT.png)
+
+Festive llama type that can be ridden but will attack you if you try to attack it. 
