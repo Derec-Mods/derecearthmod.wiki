@@ -7,6 +7,8 @@
 
 [Hostile Mobs](https://github.com/DereC4/derecearthmod/wiki/Hostile-Mobs)
 
+[Neutral Mobs](https://github.com/DereC4/derecearthmod/wiki/Neutral-Mobs)
+
 ### Blocks
 [Basic Blocks](https://github.com/DereC4/derecearthmod/wiki/Blocks)
 
