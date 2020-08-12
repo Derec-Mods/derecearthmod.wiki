@@ -1,27 +1,27 @@
 ### NightslayLachy
 
-Mooblooms/moobloom functions
+* Mooblooms/moobloom functions
 
 ### grimmdelights 
 
-Cows milkable
+* Cows milkable
 
 ### Mrbacap
 
-Skeleton Wolf taming
+* Skeleton Wolf taming
 
 ### nick_mckay_dev
 
-Blowing in horn
+* Blowing in horn
 
 ### CannibalSyndrome
 
-Furnace Golem trail
+* Furnace Golem trail
 
-Port to 1.12.2 
+* Port to 1.12.2 
 
-Shearing wooly cow and horned sheep
+* Shearing wooly cow and horned sheep
 
 ### blueguy0170
 
-Muddy lake nerfs
+* Muddy lake nerfs
