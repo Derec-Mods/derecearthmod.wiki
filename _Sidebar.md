@@ -19,5 +19,6 @@
 ### Other
 [Items](https://github.com/DereC4/derecearthmod/wiki/Items)
 
+[Suggestion Credits!](https://github.com/DereC4/derecearthmod/wiki/Implemented-User-Suggestions)
 ### Guides
 [Basic Achievement Guide](https://github.com/DereC4/derecearthmod/wiki/Basic-Achievement-Guide)
