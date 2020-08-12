@@ -5,6 +5,8 @@
 ### grimmdelights 
 
 * Cows milkable
+* Nerfed bone spider/skeleton wolf spawn rates
+* Bone spider/skeleton wolf no longer spawn in the End or Nether
 
 ### Mrbacap
 
