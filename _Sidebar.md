@@ -15,3 +15,6 @@
 [Tappables](https://github.com/DereC4/derecearthmod/wiki/Tappables)
 
 [Fluids](https://github.com/DereC4/derecearthmod/wiki/Fluids)
+
+### Items
+![Rubies](https://github.com/DereC4/derecearthmod/wiki/Items)
