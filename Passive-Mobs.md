@@ -5,7 +5,7 @@ Work in progress
 The star of the show! A super rare pig variant that can be found in all biomes!
 
 ### Cluckshroom
-![](https://i.imgur.com/cbcN2Cm.png)
+![](https://i.imgur.com/ZbO4BbP.png)
 A variant of the chicken that has shrooms on it
 
 Can be found in mushroom biomes and in roofed forests! 
@@ -17,6 +17,8 @@ You can "pick" the mushrooms gently from the chicken by right clicking! (Doing s
 Rare mob found in most biomes
 
 Spawns in herds of 2-4
+
+They can be milked with a bottle to make a rejuvenating drink! 
 
 ### 
 
