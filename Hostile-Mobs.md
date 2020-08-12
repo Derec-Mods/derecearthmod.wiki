@@ -9,5 +9,7 @@ They rarely spawn at night and in the Overworld only
 ### Skeleton Wolf
 The pets of the skeletons! They will attack you and also buff their skeletal allies if you don't defeat them fast enough!
 
+They can also be tambed to become your allies! Simply feed them rotten flesh! Be careful though!
+
 ### Tropical Slime
 Work in progress mob
