@@ -45,6 +45,7 @@ They can be milked with a bottle to make a rejuvenating drink!
 ### Ashen Cow
 
 ### Sunset Cow
+![](https://i.imgur.com/CAcTVDD.png)
 
 ## Sheep
 ### Horned Sheep
