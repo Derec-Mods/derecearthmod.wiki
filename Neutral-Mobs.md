@@ -9,7 +9,11 @@ Furnace Golems behave like regular golems and can also be healed with iron ingot
 
 They emit light as well!
 ### Melon Golem
+![](https://i.imgur.com/FS1urT5.png)
+
 A glass cannon as fragile as it's pumpkin counterpart but packs more of a punch with the power of Melon Seeds! 
 
 ### Horned Sheep 
+![](https://i.imgur.com/mKMV00f.png)
+
 A sheep variant that will ram you back if you try to attack it! Upon death, it drops horns which can be grounded into bone meal or blown to make a fun sound for fun.
