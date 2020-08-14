@@ -1,29 +1,35 @@
 ### NightslayLachy
 
-* Mooblooms/moobloom functions
+* Mooblooms/moobloom functions (1.0.5.0)
+* Buttercup (1.0.7.0)
 
 ### grimmdelights 
 
-* Cows milkable
-* Nerfed bone spider/skeleton wolf spawn rates
-* Bone spider/skeleton wolf no longer spawn in the End or Nether
+* Cows milkable (1.3.0.1)
+* Nerfed bone spider/skeleton wolf spawn rates (1.1.3.1)
+* Bone spider/skeleton wolf no longer spawn in the End or Nether (1.1.3.1)
+* Fixed cows not following wheat (Future update)
 
 ### Mrbacap
 
-* Skeleton Wolf taming
+* Skeleton Wolf taming (1.3.0.0)
 
 ### nick_mckay_dev
 
-* Blowing in horn
+* Blowing in horn (1.3.0.1)
 
 ### CannibalSyndrome
 
-* Furnace Golem trail
+* Furnace Golem trail (1.0.4.1)
 
 * Port to 1.12.2 
 
-* Shearing wooly cow and horned sheep
+* Shearing wooly cow and horned sheep (1.2.1.1)
 
 ### blueguy0170
 
-* Muddy lake nerfs
+* Muddy lake nerfs (1.1.6.3)
+
+### Juanse582
+
+* Carved melons (Future release)
