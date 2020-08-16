@@ -8,7 +8,7 @@
 * Cows milkable (1.3.0.1)
 * Nerfed bone spider/skeleton wolf spawn rates (1.1.3.1)
 * Bone spider/skeleton wolf no longer spawn in the End or Nether (1.1.3.1)
-* Fixed cows not following wheat (Future update)
+* Fixed cows not following wheat (1.4.0.0)
 
 ### Mrbacap
 
