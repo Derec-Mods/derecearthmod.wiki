@@ -19,6 +19,9 @@
 ### Other
 [Items](https://github.com/DereC4/derecearthmod/wiki/Items)
 
+[The Earth Dimension](https://github.com/DereC4/derecearthmod/wiki/The-Minecraft-Earth-Dimension)
+
 [Suggestion Credits!](https://github.com/DereC4/derecearthmod/wiki/Implemented-User-Suggestions)
+
 ### Guides
 [Basic Achievement Guide](https://github.com/DereC4/derecearthmod/wiki/Basic-Achievement-Guide)
