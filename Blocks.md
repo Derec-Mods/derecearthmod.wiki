@@ -12,6 +12,8 @@ Wearable on head!
 
 ### Rainbow Wool
 Colorful wool! (Craftable blocks will come soon)
+![](https://i.imgur.com/bqv7yTc.png)
 
 ### Rainbow Carpet
 A colorful carpet!
+![](https://i.imgur.com/0Jdp1r3.png)
