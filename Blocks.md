@@ -5,5 +5,10 @@ A block of 9 rubies, used for storage and beacon bases!
 ### Ruby Ore
 Just the ore block for rubies, found between y=0 and y=32
 
+### Carved Melon
+Since we have carved pumpkins, why not carved melons?
+Wearable on head!
+![](https://i.imgur.com/1iyGtF6.png)
+
 ### Rainbow Wool
 Colorful wool! (Craftable blocks will come soon)
