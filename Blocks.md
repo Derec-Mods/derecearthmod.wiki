@@ -1,3 +1,9 @@
 ### Ruby Block
 A block of 9 rubies, used for storage and beacon bases! 
 ![](https://i.imgur.com/6LHC5g5.png)
+
+### Ruby Ore
+Just the ore block for rubies, found between y=0 and y=32
+
+### Rainbow Wool
+Colorful wool! (Craftable blocks will come soon)
