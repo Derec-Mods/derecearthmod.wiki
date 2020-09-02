@@ -32,4 +32,8 @@
 
 ### Juanse582
 
-* Carved melons (Future release)
+* Carved melons (1.4.2.0)
+
+### Cixon
+
+* Skeleton wolves were attacking wolves (1.4.2.1)
