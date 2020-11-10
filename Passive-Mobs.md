@@ -1,18 +1,18 @@
 Work in progress
 
 ## Pigs
-### Muddy Pig
+####  Muddy Pig
 ![](https://i.imgur.com/NV3uqOj.png)
 The star of the show! A super rare pig variant that can be found in all biomes!
 
-### Spotted Pig
+#### Spotted Pig
 
-### Piebald Pig
+#### Piebald Pig
 
-### Pale Pig
+#### Pale Pig
 
 ## Chickens
-### Cluckshroom
+#### Cluckshroom
 ![](https://i.imgur.com/ZbO4BbP.png)
 A variant of the chicken that has shrooms on it
 
@@ -20,18 +20,18 @@ Can be found in mushroom biomes and in roofed forests!
 
 You can "pick" the mushrooms gently from the chicken by right clicking! (Doing so will turn it back into a normal chicken) 
 
-### Amber Chicken
+#### Amber Chicken
 Chicken with a chicken nugget type of texture
 
-### Midnight Chicken
+#### Midnight Chicken
 Chicken with a nighttime type of texture
 ![](https://i.imgur.com/NRDcB7P.png)
 
-### Stormy Chicken
+#### Stormy Chicken
 Chicken with a stormy type of texture
 
 ## Cows
-### Moobloom
+#### Moobloom
 ![](https://i.imgur.com/B94IvPt.png)
 Rare mob found in most biomes
 
@@ -39,26 +39,27 @@ Spawns in herds of 2-4
 
 They can be milked with a bottle to make a rejuvenating drink! 
 
-### Wooly Cow
+#### Wooly Cow
 
-### Albino Cow
+#### Albino Cow
 
-### Ashen Cow
+#### Ashen Cow
 
-### Sunset Cow
+#### Sunset Cow
 ![](https://i.imgur.com/CAcTVDD.png)
 
 ## Sheep
-### Horned Sheep
+#### Horned Sheep
 (More information in [neutral mobs](https://github.com/DereC4/derecearthmod/wiki/Neutral-Mobs))
 
-### Rocky Sheep
+#### Rocky Sheep
 
-### Rainbow Sheep
+#### Rainbow Sheep
 Coming soon!
 
 ## Other Passive Mobs
-### Dyed Cat
+#### Dyed Cat
+Tameable cat spawning in the wild
 
-### Glowing Squid
+#### Glowing Squid
 Work in progress
