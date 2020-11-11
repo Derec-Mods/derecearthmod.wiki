@@ -37,3 +37,7 @@
 ### Cixon
 
 * Skeleton wolves were attacking wolves (1.4.2.1)
+
+### goti4no
+
+* Muddy pigs could duplicate if you converted a pig, leading to an unfair exploit (
