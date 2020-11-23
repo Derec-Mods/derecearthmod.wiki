@@ -40,4 +40,13 @@
 
 ### goti4no
 
-* Muddy pigs could duplicate if you converted a pig, leading to an unfair exploit (
+* Muddy pigs could duplicate if you converted a pig, leading to an unfair exploit (1.4.3.0)
+* Mooblooms plant other yellow flowers (1.4.4.0)
+
+### LuyQyu
+
+* Cluckshrooms lay eggs (1.4.4.0)
+
+### maklehu
+
+* Skeleton wolves sit (1.4.4.0 basic function)
