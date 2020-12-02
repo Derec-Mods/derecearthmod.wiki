@@ -1,3 +1,5 @@
+### _Special thanks to delin for helping me create the 1.12 port!_
+
 ### NightslayLachy
 
 * Mooblooms/moobloom functions (1.0.5.0)
