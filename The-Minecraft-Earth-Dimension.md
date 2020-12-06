@@ -9,3 +9,4 @@ Currently has 4 BuildPlate Biomes
 * Mountains
 * Ice
 * Forest
+* Jungle
