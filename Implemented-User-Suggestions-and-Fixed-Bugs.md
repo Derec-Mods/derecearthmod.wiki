@@ -1,4 +1,4 @@
-### _Special thanks to delin for helping me create the 1.12 port!_
+### _Special thanks to a special girl for helping me create the 1.12 port! You know who you are <3_
 
 ### NightslayLachy
 
