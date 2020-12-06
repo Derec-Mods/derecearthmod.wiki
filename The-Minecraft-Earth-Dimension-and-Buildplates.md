@@ -10,5 +10,6 @@ Currently has 5 BuildPlate Biomes
 * Ice
 * Forest
 * Jungle
-![](https://i.imgur.com/Jt
-![](https://i.imgur.com/jzLrhBC.png)xikBz.png)
+![](https://i.imgur.com/JtxikBz.png)
+
+![](https://i.imgur.com/jzLrhBC.png)
