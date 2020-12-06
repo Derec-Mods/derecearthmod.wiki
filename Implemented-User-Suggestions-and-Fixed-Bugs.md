@@ -52,10 +52,11 @@
 ### maklehu
 
 * Skeleton wolves sit (1.4.4.0 basic function)
+* Skeleton wolves accidentally teleporting while sitting (1.4.5.0)
 
 ### Hillionliat
 
-* Moobloom extra flower planting
-* Moobloom not stopping to stare at player
-* Moobloom model correction
-* Furnace Golem model change
+* Moobloom extra flower planting (1.4.4.1)
+* Moobloom not stopping to stare at player (1.4.5.0)
+* Moobloom model correction (1.4.5.0)
+* Furnace Golem model change (1.4.5.0)
