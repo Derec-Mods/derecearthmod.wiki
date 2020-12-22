@@ -15,5 +15,5 @@ If you have a version after 1.5.0.0, there is a much more "Minecrafty" way to do
 
 ![](https://i.imgur.com/oIgzomv.png)
 
-6. Now enjoy spending your rubies! Or making them into decorative blocks i dunno it's up to you 
+6. Now enjoy spending your rubies! Or making them into decorative blocks i dunno it's up to you (as of 1.5.0.0 rubies can be used in other mods!)
 
