@@ -24,4 +24,6 @@
 [User Hall of Fame/Credits!](https://github.com/DereC4/derecearthmod/wiki/Implemented-User-Suggestions-and-Fixed-Bugs)
 
 ### Guides
+[The Shop System](https://github.com/DereC4/derecearthmod/wiki/The-Shop-System)
+
 [Basic Achievement Guide](https://github.com/DereC4/derecearthmod/wiki/Basic-Achievement-Guide)
