@@ -5,6 +5,8 @@ Work in progress
 ![](https://i.imgur.com/NV3uqOj.png)
 The star of the show! A super rare pig variant that can be found in all biomes!
 
+Other Variants: 
+
 #### Spotted Pig
 
 #### Piebald Pig
@@ -63,3 +65,6 @@ Tameable cat spawning in the wild
 
 #### Glowing Squid
 Work in progress
+
+#### Mob of Me
+A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home! 
