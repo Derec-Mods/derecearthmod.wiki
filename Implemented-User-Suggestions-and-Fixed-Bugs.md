@@ -53,6 +53,7 @@
 
 * Skeleton wolves sit (1.4.4.0 basic function)
 * Skeleton wolves accidentally teleporting while sitting (1.4.5.0)
+* Ruby shop changes (1.5.0.0)
 
 ### Hillionliat
 
@@ -60,3 +61,11 @@
 * Moobloom not stopping to stare at player (1.4.5.0)
 * Moobloom model correction (1.4.5.0)
 * Furnace Golem model change (1.4.5.0)
+
+### ClaySoldiersIsTheOne
+
+* Pinto Cows (1.5.0.0)
+
+### White_Blaze
+
+* Mob of Me (1.5.0.0)
