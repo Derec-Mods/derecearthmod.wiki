@@ -67,4 +67,5 @@ Tameable cat spawning in the wild
 Work in progress
 
 #### Mob of Me
-A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home! 
+A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home!
+![](https://i.imgur.com/hcfqr59.png) 
