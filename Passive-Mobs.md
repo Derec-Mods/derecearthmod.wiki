@@ -5,13 +5,13 @@ Work in progress
 ![](https://i.imgur.com/NV3uqOj.png)
 The star of the show! A super rare pig variant that can be found in all biomes!
 
-Other Variants: 
+#### Other Variants: 
 
-#### Spotted Pig
+* Spotted Pig
 
-#### Piebald Pig
+* Piebald Pig
 
-#### Pale Pig
+* Pale Pig
 
 ## Chickens
 #### Cluckshroom
@@ -20,7 +20,7 @@ A variant of the chicken that has shrooms on it
 
 Can be found in mushroom biomes and in roofed forests! 
 
-You can "pick" the mushrooms gently from the chicken by right clicking! (Doing so will turn it back into a normal chicken) 
+You can gently "pick" the mushrooms from the chicken by right clicking, instead of killing it! (Doing so will turn it back into a normal chicken) 
 
 #### Amber Chicken
 Chicken with a chicken nugget type of texture
@@ -41,13 +41,15 @@ Spawns in herds of 2-4
 
 They can be milked with a bottle to make a rejuvenating drink! 
 
-#### Wooly Cow
+Other Variants: 
+* Wooly Cow
 
-#### Albino Cow
+* Albino Cow
 
-#### Ashen Cow
+* Ashen Cow
 
-#### Sunset Cow
+* Sunset Cow
+
 ![](https://i.imgur.com/CAcTVDD.png)
 
 ## Sheep
