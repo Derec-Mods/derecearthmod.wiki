@@ -5,7 +5,7 @@ Work in progress
 ![](https://i.imgur.com/NV3uqOj.png)
 The star of the show! A super rare pig variant that can be found in all biomes!
 
-#### Other Variants: 
+#### Other Pig Variants: 
 
 * Spotted Pig
 
@@ -41,7 +41,7 @@ Spawns in herds of 2-4
 
 They can be milked with a bottle to make a rejuvenating drink! 
 
-Other Variants: 
+#### Other Cow Variants: 
 * Wooly Cow
 
 * Albino Cow
@@ -59,15 +59,18 @@ Other Variants:
 #### Rocky Sheep
 
 #### Rainbow Sheep
-Coming soon!
+A very rare sheep mob with a unique type of wool! 
 
 ## Other Passive Mobs
 #### Dyed Cat
 Tameable cat spawning in the wild
 
-#### Glowing Squid
-Work in progress
-
 #### Mob of Me
 A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home!
 ![](https://i.imgur.com/hcfqr59.png) 
+
+## Experimental Passive Mobs
+#### Glowing Squid
+Work in progress
+
+
