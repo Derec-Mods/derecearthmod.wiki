@@ -27,3 +27,5 @@
 [The Shop System](https://github.com/DereC4/derecearthmod/wiki/The-Shop-System)
 
 [Basic Achievement Guide](https://github.com/DereC4/derecearthmod/wiki/Basic-Achievement-Guide)
+
+[Why Tappables are not simulated gambling and are perfectly ethical and legal](https://github.com/DereC4/derecearthmod/wiki/Are-Tappables-Lootboxes%3FA-representative-takes-a-stand)
