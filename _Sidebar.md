@@ -2,6 +2,8 @@
 
 [Home](https://github.com/DereC4/derecearthmod/wiki)
 
+[User Hall of Fame/Credits](https://github.com/DereC4/derecearthmod/wiki/Implemented-User-Suggestions-and-Fixed-Bugs)
+
 ### Mobs
 [Passive Mobs](https://github.com/DereC4/derecearthmod/wiki/Passive-Mobs)
 
@@ -20,8 +22,6 @@
 [Items](https://github.com/DereC4/derecearthmod/wiki/Items)
 
 [The Earth Dimension](https://github.com/DereC4/derecearthmod/wiki/The-Minecraft-Earth-Dimension)
-
-[User Hall of Fame/Credits!](https://github.com/DereC4/derecearthmod/wiki/Implemented-User-Suggestions-and-Fixed-Bugs)
 
 ### Guides
 [The Shop System](https://github.com/DereC4/derecearthmod/wiki/The-Shop-System)
