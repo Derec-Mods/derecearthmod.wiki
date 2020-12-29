@@ -70,4 +70,10 @@
 
 * Mob of Me (1.5.0.0)
 
-### 
+### SacredSpirit123
+
+* Lobber Zombie (2.0.1.0)
+* Furnace Golem changes (2.0.1.0)
+* Phasing out glow squid (Future release)
+
+###
