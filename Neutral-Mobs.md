@@ -9,6 +9,8 @@ Furnace Golems behave like regular golems and can also be healed with iron ingot
 
 They emit light as well, and as of 1.5.1.0 will occasionally drop torches where they go!
 
+However, keep them away from water because that will slowly extinguish them!
+
 ### Melon Golem
 ![](https://i.imgur.com/FS1urT5.png)
 
