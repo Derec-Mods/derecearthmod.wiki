@@ -11,5 +11,7 @@ The pets of the skeletons! They will attack you and also buff their skeletal all
 
 They can also be tambed to become your allies! Simply feed them rotten flesh! Be careful though!
 
-### Tropical Slime
-Work in progress mob
+### Lobber Zombie
+Lobbing animation coming soon
+
+Watch out for these zombies! They'll pummel you to death with their own flesh! 
