@@ -41,6 +41,15 @@ Spawns in herds of 2-4
 
 They can be milked with a bottle to make a rejuvenating drink! 
 
+They also occasionally plant yellow variants of flowers and buttercups making farms possible with these mobs!
+
+#### Moolip
+![](https://i.imgur.com/6ax77dm.png)
+A sibling of the Moobloom, the Moolip plants pink variants of flowers!
+
+#### Pink Moobloom
+A pink cousin of the Moolip
+
 #### Other Cow Variants: 
 * Wooly Cow
 
