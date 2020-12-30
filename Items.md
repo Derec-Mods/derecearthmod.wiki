@@ -9,7 +9,7 @@ Can be blown or ground into bone meal (stonecutter works too!)
 Useful buttery flower!
 
 ### Pink Daisy
-Pink like flower
+Pink flower
 
 ### Mud Formula
 Careful with what you do with this! Can be a beverage or given to pigs
