@@ -24,6 +24,8 @@
 [The Earth Dimension](https://github.com/DereC4/derecearthmod/wiki/The-Minecraft-Earth-Dimension)
 
 ### Guides
+[Golem Construction](https://github.com/DereC4/derecearthmod/wiki/Golem-Creation)
+
 [The Shop System](https://github.com/DereC4/derecearthmod/wiki/The-Shop-System)
 
 [Basic Achievement Guide](https://github.com/DereC4/derecearthmod/wiki/Basic-Achievement-Guide)
