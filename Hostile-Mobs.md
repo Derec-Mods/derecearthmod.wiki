@@ -15,3 +15,6 @@ They can also be tambed to become your allies! Simply feed them rotten flesh! Be
 Lobbing animation coming soon
 
 Watch out for these zombies! They'll pummel you to death with their own flesh! 
+
+### Bouldering Zombie
+Athletic zombies that'll get over anything you throw at them! 
