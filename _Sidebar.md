@@ -30,4 +30,6 @@
 
 [Basic Achievement Guide](https://github.com/DereC4/derecearthmod/wiki/Basic-Achievement-Guide)
 
+[Mob Farm Ideas](https://github.com/DereC4/derecearthmod/wiki/Mob-Farms-that-you-could-make)
+
 [Why Tappables are not simulated gambling and are perfectly ethical and legal](https://github.com/DereC4/derecearthmod/wiki/Are-Tappables-Lootboxes%3FA-representative-takes-a-stand)
