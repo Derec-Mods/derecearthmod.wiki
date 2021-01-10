@@ -76,4 +76,10 @@
 * Furnace Golem changes (2.0.1.0)
 * Phasing out glow squid (Future release)
 
-###
+### EliotWL
+
+* Fatal crash (2.0.1.1)
+
+### nofacekaiju
+
+* Fatal crash (2.0.1.1)
