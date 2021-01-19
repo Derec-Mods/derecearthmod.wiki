@@ -1,5 +1,6 @@
 Materials needed:
 
+1. This mod
 1. File archiver (7zip works just fine)
 1. Internet
 1. A mouse
