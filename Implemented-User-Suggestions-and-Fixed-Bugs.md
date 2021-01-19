@@ -83,3 +83,8 @@
 ### nofacekaiju
 
 * Fatal crash (2.0.1.1)
+
+### JBalina
+
+* Skeleton Wolves burning in daylight (2.0.1.2)
+* Skeleton wolves better interaction with sit/stand (2.0.1.2)
