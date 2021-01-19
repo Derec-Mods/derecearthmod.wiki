@@ -14,13 +14,13 @@ Materials needed:
 
 With that out of the way, here's a fairly easy tutorial on how to change the Mob of Me's skin!
 
-![](https://i.imgur.com/GNsaabZ.png)
-
 From this default Mob of Me skin
 
-![](https://i.imgur.com/D3bjJt2.png)
+![](https://i.imgur.com/GNsaabZ.png)
 
 To your own!
+
+![](https://i.imgur.com/D3bjJt2.png)
 
 1. First, download the skin you want to change it to. Use a skin stealer site like [this one](https://minecraft.tools/en/skin.php)
 
