@@ -1,5 +1,9 @@
 ### _Special thanks to a special girl for helping me create the 1.12 port! You know who you are <3_
 
+### superflitten
+
+* Massive help; provided a couple of textures via PMC when I started having to make a ton of mobs per update
+
 ### CannibalSyndrome
 
 * Furnace Golem trail (1.0.4.1)
