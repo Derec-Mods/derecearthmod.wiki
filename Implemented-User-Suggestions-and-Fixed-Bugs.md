@@ -1,25 +1,5 @@
 ### _Special thanks to a special girl for helping me create the 1.12 port! You know who you are <3_
 
-### NightslayLachy
-
-* Mooblooms/moobloom functions (1.0.5.0)
-* Buttercup (1.0.7.0)
-
-### grimmdelights 
-
-* Cows milkable (1.3.0.1)
-* Nerfed bone spider/skeleton wolf spawn rates (1.1.3.1)
-* Bone spider/skeleton wolf no longer spawn in the End or Nether (1.1.3.1)
-* Fixed cows not following wheat (1.4.0.0)
-
-### Mrbacap
-
-* Skeleton Wolf taming (1.3.0.0)
-
-### nick_mckay_dev
-
-* Blowing in horn (1.3.0.1)
-
 ### CannibalSyndrome
 
 * Furnace Golem trail (1.0.4.1)
@@ -28,9 +8,29 @@
 
 * Shearing wooly cow and horned sheep (1.2.1.1)
 
+### NightslayLachy
+
+* Mooblooms/moobloom functions (1.0.5.0)
+* Buttercup (1.0.7.0)
+
 ### blueguy0170
 
 * Muddy lake nerfs (1.1.6.3)
+
+### Mrbacap
+
+* Skeleton Wolf taming (1.3.0.0)
+
+### grimmdelights 
+
+* Cows milkable (1.3.0.1)
+* Nerfed bone spider/skeleton wolf spawn rates (1.1.3.1)
+* Bone spider/skeleton wolf no longer spawn in the End or Nether (1.1.3.1)
+* Fixed cows not following wheat (1.4.0.0)
+
+### nick_mckay_dev
+
+* Blowing in horn (1.3.0.1)
 
 ### Juanse582
 
