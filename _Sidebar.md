@@ -21,7 +21,7 @@
 ### Other
 [Items](https://github.com/DereC4/derecearthmod/wiki/Items)
 
-[The Earth Dimension](https://github.com/DereC4/derecearthmod/wiki/The-Minecraft-Earth-Dimension)
+[The Earth Dimension](https://github.com/DereC4/derecearthmod/wiki/The-Minecraft-Earth-Dimension-and-Buildplates)
 
 ### Guides
 [Golem Construction](https://github.com/DereC4/derecearthmod/wiki/Golem-Creation)
