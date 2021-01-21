@@ -32,4 +32,6 @@
 
 [Mob Farm Ideas](https://github.com/DereC4/derecearthmod/wiki/Mob-Farms-that-you-could-make)
 
+[Changing Mob of Me Skin](https://github.com/DereC4/derecearthmod/wiki/Changing-Mob-of-Me-Skin)
+
 [Why Tappables are not simulated gambling and are perfectly ethical and legal](https://github.com/DereC4/derecearthmod/wiki/Are-Tappables-Lootboxes%3FA-representative-takes-a-stand)
