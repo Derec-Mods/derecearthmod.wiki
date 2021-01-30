@@ -79,6 +79,7 @@
 * Lobber Zombie (2.0.1.0)
 * Furnace Golem changes (2.0.1.0)
 * Phasing out glow squid (Future release)
+* Mob of Me Skin Changing
 
 ### EliotWL
 
@@ -96,3 +97,7 @@
 ### Yourname942
 
 * Skeleton Wolves burning in daylight (2.0.1.2)
+
+### frostfire1104
+
+* Mob of Me Skin Changing
