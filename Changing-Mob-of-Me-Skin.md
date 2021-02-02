@@ -9,6 +9,7 @@ Materials needed:
 1. The ability to drag and drop a piece of data into a folder
 1. The ability to click buttons on a tab
 1. Minecraft Java Edition
+1. Minecraft Forge (Appropriate version)
 
 ## Disclaimer: Depending on your file resolution, your skin may not work. In addition, the name of the mob can not be changed.
 
