@@ -4,7 +4,7 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 
 ### superflitten
 
-* Massive help; provided a couple of textures via PMC when I started having to make a ton of mobs per update
+* Provided a couple of textures via PMC when I started having to make a ton of mobs per update
 
 ### CannibalSyndrome
 
