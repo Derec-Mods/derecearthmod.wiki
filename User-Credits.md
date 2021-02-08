@@ -1,3 +1,5 @@
+This page is for all the users who have helped me. Whether it be with bug tracking or feature requests or asset creation, I'm very thankful!
+
 ### _Special thanks to a special girl for helping me create the 1.12 port! You know who you are <3_
 
 ### superflitten
