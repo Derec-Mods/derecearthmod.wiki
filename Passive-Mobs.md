@@ -22,15 +22,16 @@ Can be found in mushroom biomes and in roofed forests!
 
 You can gently "pick" the mushrooms from the chicken by right clicking, instead of killing it! (Doing so will turn it back into a normal chicken) 
 
-#### Amber Chicken
-Chicken with a chicken nugget type of texture
+#### Other Chicken Variants
 
-#### Midnight Chicken
-Chicken with a nighttime type of texture
+* Amber Chicken
 
-#### Stormy Chicken
-Chicken with a stormy type of texture
+* Midnight Chicken
+
+* Stormy Chicken
+
 ![](https://i.imgur.com/Br8VY0w.png)
+
 ## Cows
 #### Moobloom
 ![](https://i.imgur.com/B94IvPt.png)
@@ -47,7 +48,7 @@ They also occasionally plant yellow variants of flowers and buttercups making fa
 A sibling of the Moobloom, the Moolip plants pink variants of flowers!
 
 #### Pink Moobloom
-A pink cousin of the Moolip
+A pink cousin of the Moolip; removed mob from Minecraft Earth but we'll keep it here! 
 
 #### Other Cow Variants: 
 * Wooly Cow
