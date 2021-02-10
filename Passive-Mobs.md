@@ -27,11 +27,10 @@ Chicken with a chicken nugget type of texture
 
 #### Midnight Chicken
 Chicken with a nighttime type of texture
-![](https://i.imgur.com/NRDcB7P.png)
 
 #### Stormy Chicken
 Chicken with a stormy type of texture
-
+![](https://i.imgur.com/Br8VY0w.png)
 ## Cows
 #### Moobloom
 ![](https://i.imgur.com/B94IvPt.png)
