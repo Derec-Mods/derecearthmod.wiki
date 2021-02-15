@@ -2,7 +2,7 @@
 
 [Home](https://github.com/DereC4/derecearthmod/wiki)
 
-[Hall of Fame](https://github.com/DereC4/derecearthmod/wiki/Implemented-User-Suggestions-and-Fixed-Bugs)
+[Hall of Fame](https://github.com/Derec-Mods/derecearthmod/wiki/User-Credits)
 
 ### Mobs
 [Passive Mobs](https://github.com/DereC4/derecearthmod/wiki/Passive-Mobs)
