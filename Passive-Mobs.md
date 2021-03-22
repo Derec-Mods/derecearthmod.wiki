@@ -15,8 +15,7 @@ The star of the show! A super rare pig variant that can be found in all biomes!
 
 ## Chickens
 #### Cluckshroom
-![](https://i.imgur.com/ZbO4BbP.png)
-A variant of the chicken that has shrooms on it
+A fungal variant of the chicken.
 
 Can be found in mushroom biomes and in roofed forests! 
 
