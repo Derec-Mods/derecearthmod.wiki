@@ -30,8 +30,6 @@ You can gently "pick" the mushrooms from the chicken by right clicking, instead 
 
 * Stormy Chicken
 
-![](https://i.imgur.com/Br8VY0w.png)
-
 ## Cows
 #### Moobloom
 ![](https://i.imgur.com/B94IvPt.png)
@@ -58,8 +56,6 @@ A pink cousin of the Moolip; removed mob from Minecraft Earth but we'll keep it 
 * Ashen Cow
 
 * Sunset Cow
-
-![](https://i.imgur.com/CAcTVDD.png)
 
 ## Sheep
 #### Horned Sheep
