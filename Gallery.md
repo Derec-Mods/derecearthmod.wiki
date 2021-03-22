@@ -4,9 +4,9 @@ _Chicken variants_
 
 
 ![](https://i.imgur.com/CAcTVDD.png)
-_Some sunset cows _
+_Some sunset cows_
 
 
 
 ![](https://i.imgur.com/ZbO4BbP.png)
-_Who's defending who? _
+_Who's defending who?_
