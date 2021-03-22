@@ -1,4 +1,4 @@
-Similar to Minecraft Earth, mob spawns are separated into 5 different categories for this mod. Note that spawn rarity does not determine amount of mobs spawned per group 
+Similar to Minecraft Earth, mob spawns are separated into 5 different categories for this mod. Note that spawn rarity does not determine amount of mobs spawned per group. In addition, mob spawn rates are all lower than vanilla mob spawn rates. 
 
 1. Common
 1. Uncommon
