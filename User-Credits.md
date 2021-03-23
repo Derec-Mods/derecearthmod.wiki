@@ -103,3 +103,15 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 ### frostfire1104
 
 * Mob of Me Skin Changing
+
+### Duckster97
+
+* Pig variants not following player when holding food they like (Future release)
+
+### rafaelkai
+
+* Mud improvements (Future release)
+
+### GoombarioFan
+
+* Pale Pig had the wrong name (Future release)
