@@ -9,9 +9,7 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 ### CannibalSyndrome
 
 * Furnace Golem trail (1.0.4.1)
-
-* Port to 1.12.2 
-
+* Gave me the idea to port to 1.12.2
 * Shearing wooly cow and horned sheep (1.2.1.1)
 
 ### NightslayLachy
@@ -29,7 +27,7 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 
 ### grimmdelights 
 
-* Cows milkable (1.3.0.1)
+* Cows are milkable (1.3.0.1)
 * Nerfed bone spider/skeleton wolf spawn rates (1.1.3.1)
 * Bone spider/skeleton wolf no longer spawn in the End or Nether (1.1.3.1)
 * Fixed cows not following wheat (1.4.0.0)
