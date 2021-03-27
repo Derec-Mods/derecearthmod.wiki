@@ -97,6 +97,7 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 ### Yourname942
 
 * Skeleton Wolves burning in daylight (2.0.1.2)
+* Config (2.1.3.0)
 
 ### frostfire1104
 
@@ -104,12 +105,16 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 
 ### Duckster97
 
-* Pig variants not following player when holding food they like (Future release)
+* Pig variants not following player when holding food they like (2.1.3.0)
 
 ### rafaelkai
 
-* Mud improvements (Future release)
+* Mud improvements (2.1.3.0)
 
 ### GoombarioFan
 
-* Pale Pig had the wrong name (Future release)
+* Pale Pig had the wrong name (2.1.3.0)
+
+### SalehGrey
+
+* One of the config suggesters (2.1.3.0)
