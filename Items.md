@@ -16,3 +16,6 @@ Careful with what you do with this! Can be a beverage or given to pigs
 
 ### Mob of Me (Item)
 The Mob of Me in a portable form! 
+
+### Fancy Feather
+A fancy feather with no use as of 2.5.2.0
