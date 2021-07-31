@@ -118,3 +118,7 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 ### SalehGrey
 
 * One of the config suggesters (2.1.3.0)
+
+### thepriz
+
+* Turtles not spawning (2.5.0.3)
