@@ -21,13 +21,22 @@ Can be found in mushroom biomes and in roofed forests!
 
 You can gently "pick" the mushrooms from the chicken by right clicking, instead of killing it! (Doing so will turn it back into a normal chicken) 
 
-#### Other Chicken Variants
+#### Fancy Chicken
+![](https://i.imgur.com/wOB4E3N.png)
+A fancier variant of the chicken that drops fancy feathers on death.
 
+#### Other Chicken Variants
 * Amber Chicken
 
 * Midnight Chicken
 
 * Stormy Chicken
+
+* Bronzed Chicken
+
+* Gold Crested Chicken
+
+* Skewbald Chicken
 
 ## Cows
 #### Moobloom
@@ -55,6 +64,10 @@ A pink cousin of the Moolip; removed mob from Minecraft Earth but we'll keep it 
 * Ashen Cow
 
 * Sunset Cow
+
+* Cream Cow
+
+* Umbra Cow
 
 ## Sheep
 #### Horned Sheep
