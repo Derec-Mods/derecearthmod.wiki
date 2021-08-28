@@ -12,7 +12,7 @@ Useful buttery flower!
 Pink flower
 
 ### Mud Formula
-Careful with what you do with this! Can be a beverage or given to pigs
+Careful with what you do with this! Can be a beverage or given to pigs. Can be collected by using a bottle on mud
 
 ### Mob of Me (Item)
 The Mob of Me in a portable form! 
