@@ -1,5 +1,15 @@
 Work in progress
 
+## Humans
+#### Mob of Me
+A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home!
+
+You can also change their skin 
+![](https://i.imgur.com/hcfqr59.png) 
+
+#### Merl
+The mascot of the game has a chance to spawn every time you use the mob of me item!
+
 ## Pigs
 ####  Muddy Pig
 ![](https://i.imgur.com/NV3uqOj.png)
@@ -81,12 +91,6 @@ A very rare sheep mob with a unique type of wool!
 ## Other Passive Mobs
 #### Dyed Cat
 Tameable cat spawning in the wild
-
-#### Mob of Me
-A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home!
-
-You can also change their skin 
-![](https://i.imgur.com/hcfqr59.png) 
 
 ## Experimental Passive Mobs
 #### Glowing Squid
