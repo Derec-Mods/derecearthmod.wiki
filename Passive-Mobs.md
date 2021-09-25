@@ -1,6 +1,6 @@
 Work in progress
 
-## Humans
+## Humanoids
 #### Mob of Me
 A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home!
 
