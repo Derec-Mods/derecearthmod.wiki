@@ -80,6 +80,7 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 * Furnace Golem changes (2.0.1.0)
 * Phasing out glow squid (Future release)
 * Mob of Me Skin Changing
+* Viler Witch (2.5.6.0)
 
 ### EliotWL
 
