@@ -1,5 +1,7 @@
 _Prepare yourself, for a ton of cultural references_
 
+<details> 
+  <summary>Achievement guide (Spoilers ahead!)</summary>
 ### RWBY
 Obtain a ruby
 
@@ -20,3 +22,4 @@ Place down mud
 
 ### Hogsmeade
 Obtain a drink that's not butterbeer
+</details>
