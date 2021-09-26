@@ -2,9 +2,8 @@ Work in progress
 
 ## Humanoids
 #### Mob of Me
-A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home!
+A friendly citizen wandering around the world! Killing them just makes them an item form which you can move to another location to give them a new home! You can also change their skin 
 
-You can also change their skin 
 ![](https://i.imgur.com/hcfqr59.png) 
 
 #### Merl
@@ -13,6 +12,7 @@ The mascot of the game has a chance to spawn every time you use the mob of me it
 ## Pigs
 ####  Muddy Pig
 ![](https://i.imgur.com/NV3uqOj.png)
+
 The star of the show! A super rare pig variant that can be found in all biomes!
 
 #### Other Pig Variants: 
