@@ -115,6 +115,7 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 ### GoombarioFan
 
 * Pale Pig had the wrong name (2.1.3.0)
+* Mobs not dropping cooked meat on death (2.5.2.0)
 
 ### SalehGrey
 
