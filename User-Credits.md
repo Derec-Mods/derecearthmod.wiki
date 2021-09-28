@@ -128,3 +128,9 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 ### IMadeThisJustToPostThis
 
 * Mud gameplay breaking sound (2.5.2.0)
+
+### PlayerSlim
+* Merl texture (2.5.6.0)
+
+### Tormentist
+* Viler Witch texture (2.5.6.0)
