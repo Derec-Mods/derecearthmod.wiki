@@ -134,3 +134,8 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 
 ### Tormentist
 * Viler Witch texture (2.5.6.0)
+
+### youser123
+* Furnace golem paved road destruction (2.5.7.1)
+* Melon golem hostility fixed (2.5.7.1)
+* Cluckshroom model fixed (2.5.7.1)
