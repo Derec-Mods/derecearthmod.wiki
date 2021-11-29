@@ -23,6 +23,12 @@ The star of the show! A super rare pig variant that can be found in all biomes!
 
 * Pale Pig
 
+* Mottled Pig
+
+* Sooty Pig
+
+* Dried Muddy Pig
+
 ## Chickens
 #### Cluckshroom
 A fungal variant of the chicken.
