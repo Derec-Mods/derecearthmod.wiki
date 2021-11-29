@@ -4,7 +4,7 @@ This page is for the users who have helped me. Whether it be with bug tracking o
 
 ### superflitten
 
-* Provided a couple of textures via PMC when I started having to make a ton of mobs per update
+* Provided a lot of textures for cow, sheep, and pig mobs via PMC
 
 ### CannibalSyndrome
 
