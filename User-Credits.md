@@ -132,6 +132,9 @@ This page is for the users who have helped me. Whether it be with bug tracking o
 ### PlayerSlim
 * Merl texture (2.5.6.0)
 
+### LionCat3125
+* Viler Witch (2.5.6.0)
+
 ### Tormentist
 * Viler Witch texture (2.5.6.0)
 
