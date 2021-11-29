@@ -1,4 +1,4 @@
-This page is for all the users who have helped me. Whether it be with bug tracking or feature requests or asset creation, I'm very thankful!
+This page is for the users who have helped me. Whether it be with bug tracking or suggestions or asset creation, I'm very thankful!
 
 ### _Special thanks to a special girl for helping me create the 1.12 port! You know who you are <3_
 
@@ -139,3 +139,6 @@ This page is for all the users who have helped me. Whether it be with bug tracki
 * Furnace golem paved road destruction (2.5.7.1)
 * Melon golem hostility fixed (2.5.7.1)
 * Cluckshroom model fixed (2.5.7.1)
+
+### Juidius_Xentao77
+* Golem config option 
