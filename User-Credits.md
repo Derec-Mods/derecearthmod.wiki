@@ -128,6 +128,7 @@ This page is for the users who have helped me. Whether it be with bug tracking o
 ### IMadeThisJustToPostThis
 
 * Mud gameplay breaking sound (2.5.2.0)
+* Mud Structure spawning config option (2.7.0.0)
 
 ### PlayerSlim
 * Merl texture (2.5.6.0)
@@ -144,4 +145,4 @@ This page is for the users who have helped me. Whether it be with bug tracking o
 * Cluckshroom model fixed (2.5.7.1)
 
 ### Juidius_Xentao77
-* Golem config option 
+* Golem config option (2.7.0.0)
