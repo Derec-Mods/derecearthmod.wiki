@@ -146,3 +146,7 @@ This page is for the users who have helped me. Whether it be with bug tracking o
 
 ### Juidius_Xentao77
 * Golem config option (2.7.0.0)
+
+### Ravage656 
+
+* Viller Witches spawning in the end (2.7.0.1)
