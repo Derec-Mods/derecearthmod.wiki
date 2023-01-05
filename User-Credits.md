@@ -1,6 +1,6 @@
-This page is for the users who have helped me. Whether it be with bug tracking or suggestions or asset creation, I'm very thankful!
+Whether it be with bug tracking, suggestions, or asset creation, I'm very thankful!
 
-### _Special thanks to a special girl for helping me create the 1.12 port! You know who you are <3_
+### _Special thanks to a special girl for helping create the 1.12 port! You know who you are <3_
 
 ### superflitten
 
@@ -148,5 +148,4 @@ This page is for the users who have helped me. Whether it be with bug tracking o
 * Golem config option (2.7.0.0)
 
 ### Ravage656 
-
 * Viller Witches spawning in the end (2.7.0.1)
