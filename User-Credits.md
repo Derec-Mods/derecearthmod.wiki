@@ -149,3 +149,12 @@ Whether it be with bug tracking, suggestions, or asset creation, I'm very thankf
 
 ### Ravage656 
 * Viller Witches spawning in the end (2.7.0.1)
+
+### [Devaraja99](https://github.com/Devaraja99)
+* Found buggy 1.19.2 models (5.1.2.0)
+
+### [hihihihihqq](https://github.com/hihihihihqq)
+* Found buggy 1.19.2 models (5.1.2.0)
+
+### [TelepathicGrunt](https://github.com/TelepathicGrunt)
+* Oversized textures from Earth Mobs Mod in texture atlas (5.1.2.0)
