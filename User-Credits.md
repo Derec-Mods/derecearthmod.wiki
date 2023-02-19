@@ -158,3 +158,6 @@ Whether it be with bug tracking, suggestions, or asset creation, I'm very thankf
 
 ### [TelepathicGrunt](https://github.com/TelepathicGrunt)
 * Oversized textures from Earth Mobs Mod in texture atlas (5.1.2.0)
+
+### [Milanovsk1](https://github.com/Milanovsk1)
+* Wooly cow + horned sheep model bug (5.1.3.0)
