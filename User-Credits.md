@@ -1,3 +1,7 @@
+![Mod animals with shaders on](https://i.imgur.com/qQ3aeMc.jpg)
+
+
+***
 Whether it be with bug tracking, suggestions, or asset creation, I'm very thankful!
 
 ### _Special thanks to a special girl for helping create the 1.12 port! You know who you are <3_
