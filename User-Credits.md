@@ -162,5 +162,5 @@ Whether it be with bug tracking, suggestions, or asset creation, I'm very thankf
 ### [Milanovsk1](https://github.com/Milanovsk1)
 * Wooly cow + horned sheep model bug (5.1.3.0)
 
-### [seijitsuni](https://github.com/seijitsuni)
+### [Cartilagoxo](https://github.com/seijitsuni)
 * Melon Golem buggy model (5.2.3.0)
