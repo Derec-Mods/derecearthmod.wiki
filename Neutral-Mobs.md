@@ -1,3 +1,4 @@
+## Golems
 ### Furnace Golem
 ![](https://i.imgur.com/zFRRH7G.png)
 
@@ -16,16 +17,16 @@ However, keep them away from water because that will slowly extinguish them!
 
 A glass cannon as fragile as it's pumpkin counterpart but packs more of a punch with the power of Melon Seeds! 
 
-### Horned Sheep 
+## Horned Sheep 
 ![](https://i.imgur.com/mKMV00f.png)
 
 A sheep variant that will ram you back if you try to attack it! Upon death, it drops horns which can be grounded into bone meal or blown to make a fun sound for fun.
 
-### Jolly Llama
+## Jolly Llama
 ![](https://i.imgur.com/1t1N6QT.png)
 
 Festive llama type that can be ridden but will attack you if you try to attack it. 
 
-### Tropical Slime
+## Tropical Slime
 
 Work in progress slime type that spawns at beaches 
